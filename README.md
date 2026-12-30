@@ -6,6 +6,7 @@ It connects three messy logistics data sources (**ERP orders**, **carrier tracki
 
 ## Links
 - Live dashboard (no login or API key needed): https://swiftship-reconciler.streamlit.app
+- Walkthrough video (2-3 min): https://drive.google.com/file/d/1oh4VRuFEybLg8TSroHJBbgK-HlfgWFEG/view?usp=sharing
 - Operations handover doc: [`CUSTOMER_HANDOVER.md`](./CUSTOMER_HANDOVER.md)
 - Sample emails: [`outputs/carrier_dispute_email.txt`](./outputs/carrier_dispute_email.txt), [`outputs/customer_update_email.txt`](./outputs/customer_update_email.txt)
 
@@ -57,6 +58,7 @@ CUSTOMER_HANDOVER.md    1-2 page plain-English handover for SwiftShip's VP of Op
 - "Simulate Dirty Feed" button that loads a new messy batch with renamed ERP columns (`order_ref`, `promised_delivery`, `client_name`, `freight_rate`)
 - Optional LLM diagnosis toggle with grounding check and deterministic template fallback when no API key is set
 - Approve Dispute, Mark Resolved, and Escalate buttons saved to a persistent `audit_log` table
+- 2-3 minute customer walkthrough video linked above
 
 ## Run Locally
 
