@@ -1,0 +1,70 @@
+invoice_id,order_id,carrier,invoice_date,invoiced_amount,currency,charge_type,notes
+INV-5001,SS-1001,ApexFreight,"Dec 17, 2026",566.28,USD,freight,Standard freight charge
+INV-5002,SS-1002,CrestLine Freight,2026/12/18,USD 568.29,USD,freight,Minor currency rounding within tolerance
+INV-5003,SS-1003,VeloCargo,2026-12-19,$ 281.23,USD,freight,Standard freight charge
+INV-5004,SS-1004,SwiftAir Express,20/12/2026,"$1,214.30",USD,freight,Standard freight charge
+INV-5004,SS-1004,SwiftAir Express,20/12/2026,"$1,214.30",USD,freight,Standard freight charge
+INV-5005,SS-1005,ApexFreight,12-21-2026,850.90,USD,freight,Standard freight charge
+INV-5006,SS-1006,CrestLine Freight,"Dec 22, 2026",USD 308.41,USD,freight,Standard freight charge
+INV-5007,SS-1007,VeloCargo,2026/12/23,$ 920.35,USD,freight,Minor currency rounding within tolerance
+INV-5008,SS-1008,SwiftAir Express,2026-12-24,$442.15,USD,freight,Standard freight charge
+INV-5009,SS-1009,ApexFreight,25/12/2026,516.60,USD,freight,Standard freight charge
+INV-5010,SS-1010,CrestLine Freight,12-16-2026,USD 530.96,USD,freight,Standard freight charge
+INV-5011,SS-1011,VeloCargo,"Dec 17, 2026",$ 284.44,USD,freight,Standard freight charge
+INV-5011,SS-1011,VeloCargo,"Dec 17, 2026",$ 284.44,USD,freight,Standard freight charge
+INV-5012,SS-1012,SwiftAir Express,2026/12/18,$402.88,USD,freight,Standard freight charge
+INV-5013,SS-1013,ApexFreight,2026-12-19,525.14,USD,freight,Standard freight charge
+INV-5014,SS-1014,CrestLine Freight,20/12/2026,USD 311.90,USD,freight,Standard freight charge
+INV-5015,SS-1015,VeloCargo,12-21-2026,EUR 501.14,EUR,freight,Standard freight charge
+INV-5016,SS-1016,SwiftAir Express,"Dec 22, 2026",$381.20,USD,freight,Minor currency rounding within tolerance
+INV-5017,SS-1017,ApexFreight,2026/12/23,378.46,USD,freight,Standard freight charge
+INV-5018,SS-1018,CrestLine Freight,2026-12-24,USD 356.55,USD,freight,Standard freight charge
+INV-5019,SS-1019,VeloCargo,25/12/2026,GBP 394.62,GBP,freight,Standard freight charge
+INV-5020,SS-1020,SwiftAir Express,12-16-2026,$734.82,USD,freight,Standard freight charge
+INV-5021,SS-1021,ApexFreight,"Dec 17, 2026",746.86,USD,freight,Standard freight charge
+INV-5022,SS-1022,CrestLine Freight,2026/12/18,€377.69,EUR,freight,Standard freight charge
+INV-5023,SS-1023,VeloCargo,2026-12-19,$ 245.05,USD,freight,Standard freight charge
+INV-5023,SS-1023,VeloCargo,2026-12-19,$ 245.05,USD,freight,Standard freight charge
+INV-5024,SS-1024,SwiftAir Express,20/12/2026,$578.18,USD,freight,Standard freight charge
+INV-5025,SS-1025,ApexFreight,12-21-2026,"₹20,119.17",INR,freight,Standard freight charge
+INV-5026,SS-1026,CrestLine Freight,"Dec 22, 2026",USD 463.38,USD,freight,Standard freight charge
+INV-5027,SS-1027,VeloCargo,2026/12/23,$ 507.95,USD,freight,Standard freight charge
+INV-5028,SS-1028,SwiftAir Express,2026-12-24,"INR 105,522",INR,freight,Standard freight charge
+INV-5029,SS-1029,ApexFreight,25/12/2026,712.85,USD,freight,Standard freight charge
+INV-5030,SS-1030,CrestLine Freight,12-16-2026,"USD 1,090.91",USD,freight,Standard freight charge
+INV-5031,SS-1031,SwiftAir Express,"Dec 19, 2026",$ 1120.00,USD,freight,Standard freight charge
+INV-5032,SS-1032,SwiftAir Express,2026/12/20,"$1,076.34",USD,freight,Standard freight charge
+INV-5033,SS-1033,SwiftAir Express,2026-12-21,1391.00,USD,freight,Standard freight charge
+INV-5034,SS-1034,SwiftAir Express,22/12/2026,USD 951.16,USD,freight,Standard freight charge
+INV-5035,SS-1035,CrestLine Freight,12-24-2026,$ 994.73,USD,freight,Standard freight charge
+INV-5036,SS-1036,CrestLine Freight,"Dec 25, 2026","$1,108.30",USD,freight,Standard freight charge
+INV-5037,SS-1037,VeloCargo,2026/12/21,551.45,USD,freight,Standard freight charge
+INV-5038,SS-1038,VeloCargo,2026-12-22,USD 271.18,USD,freight,Standard freight charge
+INV-5039,SS-1039,VeloCargo,23/12/2026,$ 558.28,USD,freight,Standard freight charge
+INV-5040,SS-1040,SwiftAir Express,12-25-2026,$595.30,USD,freight,Standard freight charge
+INV-5041,SS-1041,ApexFreight,"Dec 17, 2026",EUR 2277.78,EUR,freight,Fuel + detention + peak surcharge (unapproved)
+INV-5041,SS-1041,ApexFreight,"Dec 17, 2026",EUR 2277.78,EUR,freight,Fuel + detention + peak surcharge (unapproved)
+INV-5042,SS-1042,ApexFreight,2026/12/18,"£1,666.67",GBP,freight,Re-weigh adjustment & priority fee
+INV-5043,SS-1043,ApexFreight,2026-12-19,"₹185,432.50",INR,freight,Zone reclassification surcharge
+INV-5044,SS-1044,ApexFreight,20/12/2026,"€1,019.10",EUR,freight,Manual handling surcharge
+INV-5045,SS-1045,CrestLine Freight,12-21-2026,GBP 773.79,GBP,freight,Residential liftgate fee
+INV-5046,SS-1046,VeloCargo,"Dec 22, 2026","INR 84,821",INR,freight,After-hours delivery surcharge
+INV-5047,SS-1047,VeloCargo,2026/12/23,$ 629.05,USD,freight,Fuel index variance
+INV-5048,SS-1048,ApexFreight,2026-12-24,$944.05,USD,freight,Standard freight charge
+INV-5049,SS-1048,ApexFreight,26/12/2026,944.05,USD,freight_duplicate,Re-billed shipment without voiding original invoice
+INV-5050,SS-1049,ApexFreight,25/12/2026,561.42,USD,freight,Standard freight charge
+INV-5051,SS-1049,ApexFreight,12-27-2026,USD 561.42,USD,freight_duplicate,Re-billed shipment without voiding original invoice
+INV-5052,SS-1050,CrestLine Freight,12-19-2026,USD 640.00,USD,freight,Freight billed despite ERP cancellation
+INV-5053,SS-1051,VeloCargo,"Dec 20, 2026",$ 485.00,USD,freight,Carrier billed cancelled booking
+INV-5054,SS-1052,SwiftAir Express,2026/12/27,"$1,037.37",USD,freight,Standard freight charge
+INV-5055,SS-1053,CrestLine Freight,2026-12-27,686.49,USD,freight,Standard freight charge
+INV-5056,SS-1054,CrestLine Freight,27/12/2026,"USD 1,335.31",USD,freight,Standard freight charge
+INV-5057,SS-1055,VeloCargo,12-27-2026,$ 501.59,USD,freight,Standard freight charge
+INV-5058,SS-1056,VeloCargo,"Dec 27, 2026",$488.70,USD,freight,Standard freight charge
+INV-5059,SS-1057,VeloCargo,2026/12/27,880.77,USD,freight,Standard freight charge
+INV-8801,SS-8801,ApexFreight,2026-12-20,"$1,120.00",USD,freight,Unmatched shipment charge
+INV-8802,SS-8802,CrestLine Freight,2026-12-22,€720.00,EUR,freight,No corresponding ERP booking
+INV-8803,SS-8803,VeloCargo,2026-12-24,$690.00,USD,detention,Standalone carrier detention fee
+INV-9901,SS-1020,ApexFreight,2026-12-23,TBD,USD,freight,Pending rate sheet
+INV-9902,SS-1021,SwiftAir Express,2026-12-24,450.00,XYZ,freight,Unsupported currency code
+INV-9903,,VeloCargo,2026-12-25,$310.00,USD,surcharge,Missing order reference

@@ -1,0 +1,70 @@
+order_id,customer_name,customer_tier,carrier,order_date,promised_date,order_value,contracted_rate,currency,order_status
+SS-1001,Cascade Packaging,Standard,ApexFreight,14/12/2026,12-19-2026,1400.59,566.28,USD,Delivered
+SS-1002,Oakridge Pharma,Standard,CrestLine Freight,12-15-2026,"Dec 20, 2026",1376.74,565.89,USD,Delivered
+SS-1003,Redwood Apparel Co,Standard,VeloCargo,"Dec 16, 2026",2026/12/21,1185.81,281.23,USD,Delivered
+SS-1004,Meridian MedTech,Enterprise,SwiftAir Express,2026/12/17,2026-12-22,7342.97,1214.30,USD,Delivered
+SS-1005,Vanguard Industrial,Enterprise,ApexFreight,2026-12-18,23/12/2026,6715.57,850.90,USD,Delivered
+SS-1006,Redwood Apparel Co,Standard,CrestLine Freight,19/12/2026,12-24-2026,2018.68,308.41,USD,Delivered
+SS-1007,Northstar Retail Group,Enterprise,VeloCargo,12-20-2026,"Dec 25, 2026",6327.59,917.95,USD,Delivered
+SS-1008,Silverline Tools,Standard,SwiftAir Express,"Dec 21, 2026",2026/12/26,1217.32,442.15,USD,Delivered
+SS-1009,Pinecrest Office,Standard,ApexFreight,2026/12/22,2026-12-27,1891.58,516.60,USD,Delivered
+SS-1010,Oakridge Pharma,Standard,CrestLine Freight,2026-12-13,18/12/2026,1287.80,530.96,USD,Delivered
+SS-1011,Clearview Optics,Standard,VeloCargo,14/12/2026,12-19-2026,1728.54,284.44,USD,Delivered
+SS-1012,Clearview Optics,Standard,SwiftAir Express,12-15-2026,"Dec 20, 2026",2085.05,402.88,USD,Delivered
+SS-1013,Oakridge Pharma,Standard,ApexFreight,"Dec 16, 2026",2026/12/21,3628.97,525.14,USD,Delivered
+SS-1014,Pinecrest Office,Standard,CrestLine Freight,2026/12/17,2026-12-22,3068.64,311.90,USD,Delivered
+SS-1015,Oakridge Pharma,Standard,VeloCargo,2026-12-18,23/12/2026,2410.89,501.14,EUR,Delivered
+SS-1016,Clearview Optics,Standard,SwiftAir Express,19/12/2026,12-24-2026,1186.67,378.80,USD,Delivered
+SS-1017,Beacon Electronics,Standard,ApexFreight,12-20-2026,"Dec 25, 2026",3466.19,378.46,USD,Delivered
+SS-1018,Cascade Packaging,Standard,CrestLine Freight,"Dec 21, 2026",2026/12/26,2338.90,356.55,USD,Delivered
+SS-1019,Pinecrest Office,Standard,VeloCargo,2026/12/22,2026-12-27,1436.03,394.62,GBP,Delivered
+SS-1020,Vanguard Industrial,Enterprise,SwiftAir Express,2026-12-13,18/12/2026,9785.02,734.82,USD,Delivered
+SS-1021,Meridian MedTech,Enterprise,ApexFreight,14/12/2026,12-19-2026,9022.18,746.86,USD,Delivered
+SS-1022,Beacon Electronics,Standard,CrestLine Freight,12-15-2026,"Dec 20, 2026",1177.33,377.69,EUR,Delivered
+SS-1023,Pinecrest Office,Standard,VeloCargo,"Dec 16, 2026",2026/12/21,3424.11,245.05,USD,Delivered
+SS-1024,Pinecrest Office,Standard,SwiftAir Express,2026/12/17,2026-12-22,3127.37,578.18,USD,Delivered
+SS-1025,Redwood Apparel Co,Standard,ApexFreight,2026-12-18,23/12/2026,127252.50,20119.17,INR,Delivered
+SS-1026,Pinecrest Office,Standard,CrestLine Freight,19/12/2026,12-24-2026,3157.30,463.38,USD,Delivered
+SS-1027,Clearview Optics,Standard,VeloCargo,12-20-2026,"Dec 25, 2026",2825.16,507.95,USD,Delivered
+SS-1028,Helios Semiconductors,Enterprise,SwiftAir Express,"Dec 21, 2026",2026/12/26,601710.00,105521.67,INR,Delivered
+SS-1029,Summit Auto Parts,Enterprise,ApexFreight,2026/12/22,2026-12-27,6936.19,712.85,USD,Delivered
+SS-1030,Meridian MedTech,Enterprise,CrestLine Freight,2026-12-13,18/12/2026,5548.88,1090.91,USD,Delivered
+SS-1031,Meridian MedTech,Enterprise,SwiftAir Express,16/12/2026,12-21-2026,8400.00,1120.00,USD,Delivered
+SS-1032,Summit Auto Parts,Enterprise,SwiftAir Express,12-17-2026,"Dec 22, 2026",6861.58,1076.34,USD,Delivered
+SS-1033,Vanguard Industrial,Enterprise,SwiftAir Express,"Dec 18, 2026",2026/12/23,9600.43,1391.00,USD,Delivered
+SS-1034,Northstar Retail Group,Enterprise,SwiftAir Express,2026/12/19,2026-12-24,8192.51,951.16,USD,Delivered
+SS-1035,Vanguard Industrial,Enterprise,CrestLine Freight,2026-12-21,26/12/2026,9237.84,994.73,USD,Shipped
+SS-1036,Meridian MedTech,Enterprise,CrestLine Freight,22/12/2026,12-27-2026,6093.28,1108.30,USD,Shipped
+SS-1037,Beacon Electronics,Standard,VeloCargo,12-18-2026,"Dec 22, 2026",1119.42,551.45,USD,Delivered
+SS-1038,Redwood Apparel Co,Standard,VeloCargo,"Dec 19, 2026",2026/12/23,3421.02,271.18,USD,Delivered
+SS-1039,Beacon Electronics,Standard,VeloCargo,2026/12/20,2026-12-24,2555.93,558.28,USD,Delivered
+SS-1040,Beacon Electronics,Standard,SwiftAir Express,2026-12-22,27/12/2026,3218.47,595.30,USD,Shipped
+SS-1041,Helios Semiconductors,Enterprise,ApexFreight,14/12/2026,12-19-2026,7314.81,907.41,EUR,Delivered
+SS-1042,Northstar Retail Group,Enterprise,ApexFreight,12-15-2026,"Dec 20, 2026",5436.51,682.54,GBP,Delivered
+SS-1043,Summit Auto Parts,Enterprise,ApexFreight,"Dec 16, 2026",2026/12/21,508340.83,111265.83,INR,Delivered
+SS-1044,Pinecrest Office,Standard,ApexFreight,2026/12/17,2026-12-22,2140.06,394.10,EUR,Delivered
+SS-1045,Clearview Optics,Standard,CrestLine Freight,2026-12-18,23/12/2026,2851.44,345.22,GBP,Delivered
+SS-1046,Cascade Packaging,Standard,VeloCargo,19/12/2026,12-24-2026,316505.00,50654.17,INR,Delivered
+SS-1047,Redwood Apparel Co,Standard,VeloCargo,12-20-2026,"Dec 25, 2026",2411.23,334.05,USD,Delivered
+SS-1048,Vanguard Industrial,Enterprise,ApexFreight,"Dec 21, 2026",2026/12/26,4212.07,944.05,USD,Delivered
+SS-1049,Redwood Apparel Co,Standard,ApexFreight,2026/12/22,2026-12-27,2980.80,561.42,USD,Delivered
+SS-1050,Vanguard Industrial,Enterprise,CrestLine Freight,2026-12-16,21/12/2026,3200.00,640.00,USD,Cancelled
+SS-1051,Beacon Electronics,Standard,VeloCargo,17/12/2026,12-22-2026,3086.49,266.82,USD,Cancelled
+SS-1052,Meridian MedTech,Enterprise,SwiftAir Express,12-24-2026,"Jan 01, 2027",7471.39,1037.37,USD,Shipped
+SS-1053,Meridian MedTech,Enterprise,CrestLine Freight,"Dec 24, 2026",2027/01/01,9580.36,686.49,USD,Shipped
+SS-1054,Cobalt Foods Corp,Enterprise,CrestLine Freight,2026/12/24,2027-01-01,4580.58,1335.31,USD,Shipped
+SS-1055,Beacon Electronics,Standard,VeloCargo,2026-12-24,01/01/2027,1764.78,501.59,USD,Shipped
+SS-1056,Redwood Apparel Co,Standard,VeloCargo,24/12/2026,01-01-2027,2874.91,488.70,USD,Shipped
+SS-1057,Vanguard Industrial,Enterprise,VeloCargo,12-24-2026,"Jan 01, 2027",7950.47,880.77,USD,Shipped
+SS-1058,Helios Semiconductors,Enterprise,CrestLine Freight,"Dec 28, 2026",2027/01/02,7961.47,869.00,USD,Shipped
+SS-1059,Meridian MedTech,Enterprise,VeloCargo,2026/12/28,2027-01-02,6766.40,1448.72,USD,Shipped
+SS-1060,Pinecrest Office,Standard,SwiftAir Express,2026-12-28,02/01/2027,1675.52,356.69,USD,Shipped
+SS-1001,Cascade Packaging,Standard,ApexFreight,14/12/2026,12-19-2026,1400.59,566.28,USD,Delivered
+SS-1007,Northstar Retail Group,Enterprise,VeloCargo,12-20-2026,"Dec 25, 2026",6327.59,917.95,USD,Delivered
+SS-1013,Oakridge Pharma,Standard,ApexFreight,"Dec 16, 2026",2026/12/21,3628.97,525.14,USD,Delivered
+SS-1031,Meridian MedTech,Enterprise,SwiftAir Express,16/12/2026,12-21-2026,8400.00,1120.00,USD,Delivered
+SS-1041,Helios Semiconductors,Enterprise,ApexFreight,14/12/2026,12-19-2026,7314.81,907.41,EUR,Delivered
+SS-9001,Delta Logistics Buyer,Enterprise,,2026-12-18,2026-12-24,5100.00,780.00,USD,Shipped
+SS-9002,Orion Supply,Standard,VeloCargo,2026-12-19,32/13/2026,2400.00,410.00,USD,Active
+SS-9003,Vertex Retail,Standard,SwiftAir Express,2026-12-20,2026-12-26,-450.00,300.00,USD,Active
+SS-9004,Nimbus Corp,Platinum+,CrestLine Freight,2026-12-21,2026-12-27,3900.00,520.00,USD,Shipped

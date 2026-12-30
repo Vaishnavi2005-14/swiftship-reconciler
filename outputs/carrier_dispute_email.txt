@@ -1,0 +1,19 @@
+To: claims@apexfreight-example.com
+Subject: Formal Billing Dispute - ApexFreight | 6 Invoices | Total $5,790.47
+
+Hi ApexFreight Billing Team,
+
+During our automated 3-way reconciliation of ERP orders, tracking logs, and carrier invoices (snapshot as of 2026-12-30), we identified 6 billing exception(s) totaling $5,790.47 above our contracted rates or billed in error:
+
+- Order SS-1041 | Invoice INV-5041 (Rate Overcharge): Invoiced $2,460.00 vs Contracted $980.00 -> Disputed Amount: $1,480.00
+- Order SS-1042 | Invoice INV-5042 (Rate Overcharge): Invoiced $2,100.00 vs Contracted $860.00 -> Disputed Amount: $1,240.00
+- Order SS-1048 | Invoice INV-5048, INV-5049 (Duplicate Invoice): Invoiced $1,888.10 vs Contracted $944.05 -> Disputed Amount: $944.05
+- Order SS-1043 | Invoice INV-5043 (Rate Overcharge): Invoiced $2,225.19 vs Contracted $1,335.19 -> Disputed Amount: $890.00
+- Order SS-1044 | Invoice INV-5044 (Rate Overcharge): Invoiced $1,100.63 vs Contracted $425.63 -> Disputed Amount: $675.00
+- Order SS-1049 | Invoice INV-5050, INV-5051 (Duplicate Invoice): Invoiced $1,122.84 vs Contracted $561.42 -> Disputed Amount: $561.42
+
+Please hold collection on the disputed balance of $5,790.47 and send revised invoices or credit memos within 5 business days. All supporting shipment logs and contracted rate references are available on request.
+
+Regards,
+Accounts Payable & Logistics Operations
+SwiftShip Logistics
